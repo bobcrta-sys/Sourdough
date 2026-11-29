@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-11-28T13:17:38-05:00",
-  "date": "2026-11-27",
-  "all_time": 8,
+  "checked_at": "2026-11-29T13:44:32-05:00",
+  "date": "2026-11-28",
+  "all_time": 10,
   "yesterday": 0,
-  "baseline_total": 3,
-  "baseline_avg": 0.4,
+  "baseline_total": 4,
+  "baseline_avg": 0.6,
   "spike": false,
   "error": null
 }
